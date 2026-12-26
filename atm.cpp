@@ -77,6 +77,8 @@ void withdraw(int pass ,float &balance){
     }
 }
 
+//  in this function we use reference variable to change the original value of pin in main function
+
 void change_pin(int &pass ){
     int pin ;
     int new_pin;
